@@ -1,0 +1,143 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Body with Background ===== */
+body {
+  min-height: 100vh;
+  background: url("logo/logo.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+  position: relative;
+}
+
+/* Dark overlay */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: -1;
+}
+
+/* ===== Navbar ===== */
+nav {
+  background: #0c0c0c;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+nav .logo {
+  font-size: 22px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #00aaff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  color: #00aaff;
+}
+
+/* ===== Services Section ===== */
+.services-section {
+  text-align: center;
+  padding: 120px 20px 60px; /* below navbar */
+}
+
+.services-section h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #00aaff;
+}
+
+.services-section p {
+  font-size: 1.1rem;
+  color: #ddd;
+  margin-bottom: 40px;
+}
+
+/* ===== Service Cards ===== */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 25px;
+  border-radius: 12px;
+  border: 2px solid #00aaff;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card i {
+  font-size: 2rem;
+  color: #00aaff;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.card h3 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+  color: #00aaff;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #eee;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 191, 255, 0.4);
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #111;
+  color: #00aaff;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.95rem;
+  border-top: 2px solid #00aaff;
+  margin-top: 40px;
+}

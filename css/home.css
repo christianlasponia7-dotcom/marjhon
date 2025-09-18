@@ -1,0 +1,141 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Navbar ===== */
+nav {
+  background: #0c0c0c; 
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+nav .logo {
+  font-size: 22px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #00aaff;
+}
+
+/* ===== Menu ===== */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  color: #00aaff;
+}
+
+/* ===== Hamburger Icon ===== */
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* ===== Responsive Menu ===== */
+@media (max-width: 768px) {
+  nav ul {
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    background: #0c0c0c;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px 0;
+    display: none; /* hidden by default */
+  }
+
+  nav ul.show {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+    color: #fff;
+  }
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  min-height: 100vh; /* always fills the screen height */
+  background: url("logo/logo.jpg") no-repeat center center;
+  background-size: cover; /* scale image to cover entire screen */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 80px; /* prevent navbar overlap instead of margin */
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 12px;
+  color: #fff;
+  border: 2px solid #00aaff;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: #00aaff;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #ddd;
+}
+
+.btn {
+  display: inline-block;
+  background: #0077cc;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+.btn:hover {
+  background: #00aaff;
+  transform: scale(1.05);
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #111;
+  color: #00aaff;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.95rem;
+  border-top: 2px solid #00aaff;
+}
